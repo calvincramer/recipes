@@ -9,5 +9,6 @@
   ],
   "textFontFamily": "",
   "monospaceFontFamily": "Hack Nerd Font Mono",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }

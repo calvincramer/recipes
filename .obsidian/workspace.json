@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "dc9d1cda306769fb",
+        "id": "0926eeeb37e5c95c",
         "type": "tabs",
         "children": [
           {
-            "id": "63ba9e95641754c4",
+            "id": "a95f6bcbda7cdf39",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Breakfasts/Breakfast Burritos Easy.md",
+                "file": "Dinners/Empanadas.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,37 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Breakfast Burritos Easy"
-            }
-          }
-        ]
-      },
-      {
-        "id": "6b441dc15062b49b",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "a9d722d97623bdfb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Breakfasts/Breakfast Burritos From Scratch.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Breakfast Burritos From Scratch"
+              "title": "Empanadas"
             }
           }
         ]
@@ -225,8 +195,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "63ba9e95641754c4",
+  "active": "a95f6bcbda7cdf39",
   "lastOpenFiles": [
+    "Dinners/Dinners.md",
+    "Dinners/Empanadas.md",
+    "Dinners/Cast Iron Pan Pizza.md",
+    "Meal Prep/Curry Roux Blocks.md",
     "Breakfasts/Breakfast Burritos From Scratch.md",
     "Breakfasts/Breakfast Burritos Easy.md",
     "Breakfasts/Breakfasts.md",
@@ -235,7 +209,6 @@
     "Sauces/Guacamole.md",
     "Sauces/Red Salsa.md",
     "Sauces/Sauces.md",
-    "Meal Prep/Curry Roux Blocks.md",
     "Meal Prep/Meal Prep.md",
     "Breakfasts/Egg Spinach Omlette.md",
     "Desserts and Baking/Lemon Blueberry Muffins.md",
@@ -250,9 +223,6 @@
     "Breads/Garlic Bread.md",
     "Desserts and Baking/Pumpkin Pie.md",
     "Desserts and Baking/Pumpkin Cheesecake.md",
-    "Sides/Stuffing.md",
-    "Sides/Sides.md",
-    "Sauces/Gravy.md",
     "Soups",
     "Meal Prep",
     "Sauces",
